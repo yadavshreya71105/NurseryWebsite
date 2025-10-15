@@ -1,0 +1,15 @@
+package com.symbiosis.nurserybackend.service;
+
+import java.util.List;
+
+import com.symbiosis.nurserybackend.model.Orderdetails;
+
+public interface OrderdetailsService {
+	Orderdetails insert(Orderdetails o);
+	void delete(int id);
+	Orderdetails search(int id);
+	Orderdetails update(int id,Orderdetails np);
+	List<Orderdetails> getAll();
+	List<Orderdetails> Login(String emailid,String password);
+
+}

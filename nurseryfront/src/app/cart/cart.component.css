@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('https://i.pinimg.com/736x/a9/c7/f9/a9c7f9a53c2f076346bb79accc81d72c.jpg');
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.register-form {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    width: 450px;
+    max-width: 90%;
+    text-align: center;
+}
+
+.register-form h2 {
+    color: #27ae60;
+    margin-bottom: 10px;
+}
+
+.register-form h4 {
+    color: #27ae60;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: #f9f9f9;
+}
+
+
+
+.form-group input,
+.form-group select {
+    border: none;
+    outline: none;
+    flex: 1;
+    background: transparent;
+    font-size: 16px;
+}
+
+.center-image {
+    display: flex;
+    justify-content: center;
+    /* horizontal center */
+    align-items: center;
+    /* vertical center */
+    margin-bottom: 20px;
+    /* some spacing below */
+}
+
+.register-btn {
+    background-color: #27ae60;
+    color: white;
+    padding: 10px 20px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.register-btn:hover {
+    background-color: #219150;
+}
+
+.login-link {
+    margin-top: 15px;
+    color: #e67e22;
+}
+
+.login-link a {
+    color: #e67e22;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,15 @@
+package com.symbiosis.nurserybackend.service;
+
+import java.util.List;
+
+import com.symbiosis.nurserybackend.model.Cart;
+import com.symbiosis.nurserybackend.model.Register;
+
+public interface CartService {
+	Cart insert(Cart r);
+	void delete(int id);
+	Cart search(int id);
+	Cart update(int id,Cart r);
+	List<Cart> getAll();
+	List<Cart> Login(String emailid,String password);
+}

@@ -1,0 +1,29 @@
+<div class="category-buttons">
+    <button class="category-btn" (click)="showitems('Indoor plants')">Indoor plants</button>
+    <button class="category-btn" (click)="showitems('Outdoor plants')">Outdoor plants</button>
+    <button class="category-btn" (click)="showitems('Succulent')">Succulent</button>
+    <button class="category-btn" (click)="showitems('Cactus')">Cactus</button>
+    <button class="category-btn" (click)="showitems('Ceramic Pot')">Ceramic Pot</button>
+</div>
+<div class="row justify-content-evenly">
+    <div *ngFor="let c of p" class="card product-card" style="width: 18rem;">
+        <img src="{{c.image}}" class="card-img-top product-img" alt="product image">
+        <div class="card-body">
+            <h5 class="card-title">{{c.category}}</h5>
+            <p class="card-text">{{c.pname}}</p>
+            <p class="card-text">{{c.description}}</p>
+            <p class="card-text">
+                <span class="label">Price:</span>
+                <span class="price">₹ {{ c.price }}</span>
+            </p>
+            <p class="card-text">
+                <span class="label">Available Stock:</span>
+                <span class="stock">{{ c.quantity }}</span>
+            </p>
+
+
+            <a *ngIf="semail != null" class="btn btn-primary" (click)="gotocart(c)">Add to cart</a>
+        </div>
+
+    </div>
+</div>

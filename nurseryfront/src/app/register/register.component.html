@@ -1,0 +1,69 @@
+<div class="register-container">
+    <form class="register-form" (ngSubmit)="submitdata()">
+        <h2> 🌿Green Leaf Nursery</h2>
+        <h4> Register</h4>
+
+        <!-- Full Name -->
+
+        <div class="form-group">
+
+            👤
+            <input type="text" placeholder="Full Name" name="name" [(ngModel)]="reg.name">
+        </div>
+
+        <!-- Address -->
+        <div class="form-group">
+            🏠
+            <input type="text" placeholder="Address" name="address" [(ngModel)]="reg.address" />
+        </div>
+
+        <!-- City -->
+        <div class="form-group">
+            🏙️
+            <input type="text" placeholder="City" name="city" [(ngModel)]="reg.city" />
+        </div>
+
+        <!-- Gender -->
+        <div class="form-group">
+            <label>🚻 Gender:</label><br>
+
+            <label>
+                <input type="radio" name="gender" [(ngModel)]="reg.gender" value="Male">
+                Male
+            </label><br>
+
+            <label>
+                <input type="radio" name="gender" [(ngModel)]="reg.gender" value="Female">
+                Female
+            </label><br>
+
+        </div>
+
+        <!-- Phone -->
+        <div class="form-group">
+            📞
+            <input type="tel" placeholder="Phone Number" name="phone" [(ngModel)]="reg.mobile" />
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+            ✉️
+            <input type="email" placeholder="Email ID" name="email" [(ngModel)]="reg.emailid" />
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+            🔒
+            <input type="password" placeholder="Password" name="password" [(ngModel)]="reg.password" />
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="register-btn">
+            Register
+        </button>
+
+        <p class="login-link"> Already have an account?
+            <a href="/login">Login</a>
+        </p>
+    </form>
+</div>

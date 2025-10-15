@@ -1,0 +1,42 @@
+.title {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 3rem;
+    color: #2f4f4f;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #6c757d;
+}
+
+.carousel-img {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.btn-success {
+    background-color: #228B22;
+    border-color: #1e7e34;
+}
+
+.bg {
+    background-image: url("https://t3.ftcdn.net/jpg/03/39/06/02/360_F_339060225_w8ob8LjMJzPdEqD9UFxbE6ibcKx8dFrP.jpg");
+    background-size: cover;
+}
+
+.text {
+    text-align: center;
+}
+
+.font {
+    font-family: cursive;
+    font-size: medium;
+}

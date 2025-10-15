@@ -1,0 +1,51 @@
+<div class="register-container">
+    <form class="register-form" (ngSubmit)="submitToCart()">
+        <h2>🛒 Green Leaf Nursery</h2>
+        <h4>Add to Cart</h4>
+
+        <!-- Product Image -->
+        <div class="form-group center-image" *ngIf="product.image">
+            <img [src]="product.image" alt="Product Image" width="200" />
+        </div>
+
+        <!-- Email ID -->
+        <div class="form-group">
+            ✉️
+            <input type="email" placeholder="Email ID" name="emailid" [(ngModel)]="product.emailid" required />
+        </div>
+
+        <!-- Product Name -->
+        <div class="form-group">
+            🪴
+            <input type="text" name="pname" [(ngModel)]="product.pname" readonly />
+        </div>
+
+        <!-- Category -->
+        <div class="form-group">
+            🗂️
+            <input type="text" name="category" [(ngModel)]="product.category" readonly />
+        </div>
+
+        <!-- Price -->
+        <div class="form-group">
+            💲
+            <input type="number" name="price" [(ngModel)]="product.price" readonly />
+        </div>
+
+        <!-- Editable Quantity -->
+        <div class="form-group">
+            🔢
+            <input type="number" name="quantity" [(ngModel)]="product.quantity" min="1" required
+                placeholder="Quantity" />
+        </div>
+
+        <!-- Auto-calculated Amount -->
+        <div class="form-group">
+            💰
+            <input type="number" [value]="amount" readonly />
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="register-btn">Add to Cart</button>
+    </form>
+</div>

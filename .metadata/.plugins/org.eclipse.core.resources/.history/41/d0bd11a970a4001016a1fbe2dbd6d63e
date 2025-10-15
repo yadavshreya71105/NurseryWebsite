@@ -1,0 +1,14 @@
+package com.symbiosis.nurserybackend.service;
+
+import java.util.List;
+
+import com.symbiosis.nurserybackend.model.Feedback;
+
+public interface FeedbackService {
+	Feedback insert(Feedback f);
+	void delete(int id);
+	Feedback search(int id);
+	Feedback update(int id,Feedback f);
+	List<Feedback> getAll();
+
+}

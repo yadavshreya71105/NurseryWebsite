@@ -1,0 +1,48 @@
+package com.symbiosis.nurserybackend.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+
+import com.symbiosis.nurserybackend.exception.ResourceNotFoundException;
+import com.symbiosis.nurserybackend.model.Register;
+import com.symbiosis.nurserybackend.repository.RegisterRepository;
+
+public class RegisterServiceImpl implements RegisterService {
+	
+	@Autowired
+    @Qualifier("regRepo")
+    private RegisterRepository regRepo;
+    @Override
+    public Register insert(Register r) {
+        // TODO Auto-generated method stub
+        return regRepo.save(r);
+    }
+    @Override
+    public void delete(int id) {
+    	Register r=regRepo.findById(id).orElseThrow(() ->new ResourceNotFoundException("Register not found with id "+id));
+    	regRepo.deleteById(id);
+    }
+    @Override
+    public Register search(int id) {
+    	Register r=regRepo.findById(id).orElseThrow(() ->new ResourceNotFoundException("Register not found with id "+id));
+        return r;
+    }
+    @Override
+    public Register update(int id, Register r) {
+    	Register rold=regRepo.findById(id).orElseThrow(() ->new ResourceNotFoundException("Register not found with id "+id));
+       rold.setRegisterid(r.getRegisterid());
+       rold.setCategory(r.getCategory());
+       rold.setPname(r.getPname());
+       rold.setDescription(r.getDescription());
+       rold.setPrice(r.getPrice());
+       rold.setQuantity(r.getQuantity());
+       rold.setImage(r.getImage());
+       return regRepo.save(r);
+    }
+    @Override
+    public List<Register> getAll() {
+       return regRepo.findAll();
+}
+}

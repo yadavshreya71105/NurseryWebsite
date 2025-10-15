@@ -1,0 +1,22 @@
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">Name</th>
+            <th scope="col">Emailid</th>
+            <th scope="col">Rating</th>
+            <th scope="col">Message</th>
+
+        </tr>
+    </thead>
+    <tbody>
+
+        <tr *ngFor="let f of farr">
+            <td>{{f.name}}</td>
+            <td>{{f.emailid}}</td>
+            <td>{{f.rating}}</td>
+            <td>{{f.msg}}</td>
+
+        </tr>
+
+    </tbody>
+</table>
